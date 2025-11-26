@@ -1,0 +1,103 @@
+Código Comida	Comida
+2345743	Aceite de Oliva
+170110	Ají Rojo
+170428	Ají Verde
+2346393	Almendras
+173950	Arándano Azul (congelado)
+171710	Arándanos Negros (Congelados)
+175117	Arenque
+168878	Arroz Blanco
+168064	Arroz con Habichuela Negras
+173904	Avena
+952310	Avena Remojada
+168833	Azúcar morena
+2341297	Bacon
+2345225	Batata Frita
+109523	Batido de Fresa y Arándano
+193250	Batido de Fresa y Arándano (Proteína)
+169016	Bistec de Res
+169967	Brócoli
+171890	Café 
+595499	Caldo de Pollo
+172161	Carne Molida (N/A grasa)
+170100	Cebolla
+2341312	Chivo
+167587	Chocolate de Leche
+170273	Chocolate Negro (70%)
+2678649	Coca Cola (Clásica)
+170531	Espinaca
+168209	Frambuesa (Congelada)
+168173	Fresas (congeladas)
+168199	Fritos
+761924	Galletas Ritz con Queso
+173799	Garbanzo
+1459652	Gatorade
+172472	Guandules
+1105314	Guineo Maduro
+170105	Guisantes Verdes
+175237	Habichuelas Negras
+175242	Habichuelas Rojas
+172080	Hamburguesa (sin bacón)
+168809	Helado de Chocolate
+2677154	Helado de Ron con Pasas
+1065149	Honey Mústard
+748967	Huevo
+173865	Jamón
+167747	Jugo de Limón
+170904	Kéfir
+1460703	Kétchup
+170879	Leche de Chocolate
+171269	Leche Descremada
+746782	Leche Entera
+172194	Leche Evaporada
+2346391	Lechuga
+175254	Lentejas
+167887	Lomo de Cerdo (Frita-Sartén)
+167842	Lomo de Cerdo (Horneada)
+169998	Maíz Dulce
+1933592	Maíz Molido
+169910	Mango
+173410	Mantequilla con Sal
+168201	Manzana Roja
+2663817	Mayo
+169640	Miel
+172388	Muslo de Pollo (sin hueso)
+1458566	Oreos
+169015	Palitos de Mozarela (fritos)
+173141	Palomitas con Mantequilla
+2343081	Pan de Agua
+2344896	Papa Rostizadas
+169836	Papas Fritas (genéricas)
+168164	Pasas
+2461833	Pechuga de Pavo Molida
+171078	Pechuga de Pollo (Frita)
+171477	Pechuga de Pollo (Horneada)
+173321	Pechurinas
+169118	Pera
+168370	Pierna de Cerdo
+171058	Pollo Frito
+173180	Proteína Whey
+171251	Queso Danés
+329370	Queso Mozzarella
+172936	Salami (General)
+172935	Salami (Res)
+519499	Salsa BBQ
+172200	Salsa de Queso
+171167	Salsa Teriyaki
+2341708	Sardinas
+169279	Sauerkraut
+2515374	Semillas de Cajuil
+170554	Semillas de Chía
+170332	Taco Duro (Taco Bell)
+231095	Tipili con Vegetales
+170050	Tomate
+170287	Trigo Bulgur
+2346412	Uvas
+173469	Vinagre
+174158	Agua
+170786	Wrap de Pollo
+2259793	Yogurt Entero
+169339	Zanahoria
+
+
+

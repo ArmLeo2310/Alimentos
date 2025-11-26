@@ -1,0 +1,45 @@
+Inglés	Español
+Biotin	Vitamina B-7
+Calcium, Ca	Calcio
+Carbohydrate, by difference	Carbohidratos
+Cholesterol	Colesterol
+Choline, total	Colina
+Copper, Cu	Cobre
+Energy	Calorías
+Energy (Atwater General Factors)	Calorías (Atwater)
+Fatty acids, total monounsaturated	Grasa Monosaturada
+Fatty acids, total polyunsaturated	Grasa Polisaturada
+Fatty acids, total saturated	Grasa Saturada
+Fiber, total dietary	Fibra
+Folate, total	Folato
+Iodine, I	Yodo
+Iron, Fe	Hierro
+Magnesium, Mg	Magnesio
+Manganese, Mn	Manganeso
+Molybdenum, Mo	Molibdeno
+Niacin	Vitamina B-3
+Pantothenic acid	Vitamina B-5
+Phosphorus, P	Fósforo
+Potassium, K	Potasio
+Protein	Proteína
+Riboflavin	Vitamina B-2
+Selenium, Se	Selenio
+Sodium, Na	Sodio
+Sugars, Total	Azúcar
+Thiamin	Vitamina B-1
+Total lipid (fat)	Grasa
+Total Sugars	Azúcar
+Vitamin A, IU	Vitamina A, IU
+Vitamin A, RAE	Vitamina A, RAE
+Vitamin B-12	Vitamina B-12
+Vitamin B-6	Vitamina B-6
+Vitamin C, total ascorbic acid	Vitamina C
+Vitamin D (D2 + D3)	Vitamina D (total)
+Vitamin D (D2 + D3), International Units	Vitamina D (total), IU
+Vitamin D3 (cholecalciferol)	Vitamina D-3
+Vitamin E (alpha-tocopherol)	Vitamina E
+Vitamin K (Dihydrophylloquinone)	Vitamina K (Dihidrofiloquinona)
+Vitamin K (Menaquinone-4)	Vitamina K-2
+Vitamin K (phylloquinone)	Vitamina K-1
+Water	Agua
+Zinc, Zn	Zinc
